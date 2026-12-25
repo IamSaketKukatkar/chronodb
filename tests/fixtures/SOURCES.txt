@@ -1,0 +1,12 @@
+Real data, trimmed, converted to line protocol by scripts/convert_datasets.py.
+Timestamps are whole seconds (--precision s).
+
+uci_power_400.lp
+  First 400 complete rows of "Individual household electric power
+  consumption" (G. Hebrail, A. Berard, 2012), UCI Machine Learning
+  Repository, https://doi.org/10.24432/C58K54. Licence: CC BY 4.0.
+
+noaa_lga_300.lp
+  First 300 observations of 2023 from LaGuardia Airport, New York (station
+  725030-14732), NOAA Integrated Surface Database, global-hourly.
+  US Government work, public domain.
