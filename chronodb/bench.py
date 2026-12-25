@@ -209,6 +209,7 @@ def _queries(directory: str, db: DB) -> list[dict]:
 
             result, wall, cpu = _timed(go)
             chunks = db.counters["chunks_decoded"] + db.counters["chunk_cache_hits"] - before
+            decoded = db.counters["chunks_decoded"] - decoded_before
             # Samples the query had to look at: every sample of every
             # matching series in the range.
             touched = sum(len(ts) for _, ts, _ in db.select(_matchers(text, one, whole), low, high))
@@ -218,7 +219,7 @@ def _queries(directory: str, db: DB) -> list[dict]:
                 "samples_scanned": touched,
                 "samples_per_sec": _rate(touched, wall),
                 "chunks_touched": chunks,
-                "chunks_decoded": db.counters["chunks_decoded"] - decoded_before,
+                "chunks_decoded": decoded,
                 "points_returned": sum(len(s.points) for s in result),
             }
         out.append(row)

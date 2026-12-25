@@ -60,7 +60,7 @@ echo "== whole database on disk"
     "$CHRONODB" stats "$DATA/db-$name" --blocks 0
     "$CHRONODB" verify "$DATA/db-$name"
   done
-} > "$OUT/database-size.txt"
+} | sed "s|$DATA|DATA|g" > "$OUT/database-size.txt"
 
 echo "== harnesses"
 "$CHRONODB" codectest --seeds 5000 --json > "$OUT/codectest-none.json"
