@@ -1,0 +1,10 @@
+2026-12-25T00:46:23Z
+Darwin 25.6.0 arm64
+Python 3.12.16
+ 6:16  up 14 days,  9:37, 1 user, load averages: 6.29 10.19 10.95
+Apple M5
+10
+17179869184
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=7209059)	17%; charging; 11:31 remaining present: true
+ lowpowermode         0

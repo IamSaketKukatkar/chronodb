@@ -1,0 +1,28 @@
+{
+  "samples": 51371,
+  "chunks": 430,
+  "bytes": 359218,
+  "bytes_per_sample": 6.992622296626501,
+  "compression_ratio": 2.288125873425051,
+  "timestamp_bits_per_sample": 21.93182924217944,
+  "value_bits_per_sample": 32.774464191859224,
+  "header_bits_per_sample": 1.205349321601682,
+  "timestamps_pct": {
+    "1 bit (on schedule)": 20.52,
+    "9 bits": 0.56,
+    "12 bits": 1.82,
+    "16 bits": 30.56,
+    "36 bits": 46.54
+  },
+  "values_pct": {
+    "1 bit (unchanged)": 41.81,
+    "'10' same window": 51.86,
+    "'11' new window": 6.33
+  },
+  "avg_bits_same_window": 56.28689858803043,
+  "avg_bits_new_window": 54.41253101736973,
+  "series": 4,
+  "chunk_samples": 120,
+  "timestamp_unit": "s",
+  "round_trip": "bit-exact"
+}

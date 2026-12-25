@@ -1,0 +1,39 @@
+{
+  "bug": "stale-lookback",
+  "seeds": 200,
+  "seeds_with_mismatches": 200,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: max by (host, zone) (requests_total)  start=-86168267 end=-81346995 step=688753 lookback=1000: different series: engine has 3, reference has 2 (only in engine: [(('host', 'b'),)], only in reference: [])",
+    "seed 1: max by (nope, zone) ({host=\"c\"})  start=1361855 end=3508895 step=67095 lookback=60000: {'zone': 'eu-2'}: engine has 33 points, reference has 30, or at different times",
+    "seed 2: temperature  start=19100740 end=21420624 step=51552 lookback=300000: different series: engine has 5, reference has 2 (only in engine: [(('__name__', 'temperature'), ('host', 'c'), ('zone', 'us-1'))], only in reference: [])",
+    "seed 3: temperature  start=-82472433 end=-82430553 step=300000 lookback=300000: different series: engine has 1, reference has 0 (only in engine: [(('__name__', 'temperature'), ('host', 'a'))], only in reference: [])",
+    "seed 4: requests_total{host=\"c\",zone=\"eu-1\"}  start=1700002022037 end=1700002922037 step=15000 lookback=60000: {'__name__': 'requests_total', 'host': 'c', 'zone': 'eu-1'}: engine has 61 points, reference has 29, or at different times"
+  ],
+  "queries": 1640,
+  "queries_with_results": 1035,
+  "points_compared": 49465,
+  "queries_by_kind": {
+    "avg by": 95,
+    "avg_over_time": 74,
+    "count by": 93,
+    "count_over_time": 81,
+    "increase": 75,
+    "last_over_time": 85,
+    "max by": 101,
+    "max_over_time": 77,
+    "min by": 85,
+    "min_over_time": 83,
+    "quantile_over_time": 80,
+    "rate": 73,
+    "raw samples": 157,
+    "selector": 284,
+    "sum by": 116,
+    "sum_over_time": 81
+  },
+  "samples_written": 586680,
+  "series": 1264,
+  "blocks_at_query_time": 1097,
+  "reopens": 234,
+  "seconds": 3.85
+}

@@ -1,0 +1,33 @@
+{
+  "bug": "early-wal-truncate",
+  "seeds": 200,
+  "seeds_with_mismatches": 0,
+  "first_failing_seed": null,
+  "examples": [],
+  "queries": 60000,
+  "queries_with_results": 36794,
+  "points_compared": 2089915,
+  "queries_by_kind": {
+    "avg by": 3799,
+    "avg_over_time": 2638,
+    "count by": 3766,
+    "count_over_time": 2615,
+    "increase": 2752,
+    "last_over_time": 2679,
+    "max by": 3727,
+    "max_over_time": 2773,
+    "min by": 3771,
+    "min_over_time": 2692,
+    "quantile_over_time": 2716,
+    "rate": 2683,
+    "raw samples": 6045,
+    "selector": 10906,
+    "sum by": 3708,
+    "sum_over_time": 2730
+  },
+  "samples_written": 586680,
+  "series": 1264,
+  "blocks_at_query_time": 1097,
+  "reopens": 234,
+  "seconds": 45.42
+}

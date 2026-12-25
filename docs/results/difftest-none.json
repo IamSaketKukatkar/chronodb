@@ -1,0 +1,33 @@
+{
+  "bug": "none",
+  "seeds": 1000,
+  "seeds_with_mismatches": 0,
+  "first_failing_seed": null,
+  "examples": [],
+  "queries": 300000,
+  "queries_with_results": 184649,
+  "points_compared": 10706255,
+  "queries_by_kind": {
+    "avg by": 19001,
+    "avg_over_time": 13510,
+    "count by": 18681,
+    "count_over_time": 13513,
+    "increase": 13464,
+    "last_over_time": 13532,
+    "max by": 18806,
+    "max_over_time": 13591,
+    "min by": 18625,
+    "min_over_time": 13479,
+    "quantile_over_time": 13692,
+    "rate": 13479,
+    "raw samples": 29992,
+    "selector": 54366,
+    "sum by": 18748,
+    "sum_over_time": 13521
+  },
+  "samples_written": 2956950,
+  "series": 6412,
+  "blocks_at_query_time": 5345,
+  "reopens": 1169,
+  "seconds": 251.01
+}

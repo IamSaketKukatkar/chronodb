@@ -1,0 +1,39 @@
+{
+  "bug": "compact-drop-last",
+  "seeds": 200,
+  "seeds_with_mismatches": 139,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: {zone=\"\",host=~\"a|b\"}  start=-83072738 end=-82625414 step=60000 lookback=300000: {'__name__': 'requests_total', 'host': 'b'}: engine has 57 points, reference has 58, or at different times",
+    "seed 1: max by (nope, zone) ({host=\"c\"})  start=1361855 end=3508895 step=67095 lookback=60000: {'zone': 'eu-2'}: engine has 29 points, reference has 30, or at different times",
+    "seed 2: sum_over_time(temperature[5m])  start=19367445 end=19367445 step=1 lookback=3600000: {'host': 'a', 'zone': 'eu-1'} at t=19367445: engine says 304.368765, reference says 333.658765",
+    "seed 3: sum by (nope) (count_over_time(queue_depth{host!=\"c\"}[1h]))  start=-83273734 end=-80594708 step=300000 lookback=1000: {} at t=-83273734: engine says 181.0, reference says 206.0",
+    "seed 4: temperature{host=\"web-1\"}  start=1700001967093 end=1700002267093 step=5000 lookback=300000: {'__name__': 'temperature', 'host': 'web-1', 'zone': 'eu-1'} at t=1700002067093: engine says 10.8, reference says 13.346629"
+  ],
+  "queries": 19002,
+  "queries_with_results": 12536,
+  "points_compared": 645895,
+  "queries_by_kind": {
+    "avg by": 1169,
+    "avg_over_time": 844,
+    "count by": 1171,
+    "count_over_time": 845,
+    "increase": 881,
+    "last_over_time": 825,
+    "max by": 1151,
+    "max_over_time": 889,
+    "min by": 1233,
+    "min_over_time": 854,
+    "quantile_over_time": 850,
+    "rate": 859,
+    "raw samples": 1872,
+    "selector": 3516,
+    "sum by": 1143,
+    "sum_over_time": 900
+  },
+  "samples_written": 586680,
+  "series": 1264,
+  "blocks_at_query_time": 1097,
+  "reopens": 234,
+  "seconds": 15.78
+}

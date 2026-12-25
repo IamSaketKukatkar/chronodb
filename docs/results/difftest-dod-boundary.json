@@ -1,0 +1,39 @@
+{
+  "bug": "dod-boundary",
+  "seeds": 200,
+  "seeds_with_mismatches": 118,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: 'count (queue_depth{zone=\"\"})' failed: blocks/b0000000010: chunk at byte 113 does not match its index",
+    "seed 1: temperature{host!=\"zürich\"}  start=125537 end=4334665 step=210456 lookback=300000: {'__name__': 'temperature', 'host': 'b', 'zone': 'us-1'}: engine has 226 points, reference has 226, or at different times",
+    "seed 2: 'quantile_over_time(0.99, temperature{zone=~\".*\"}[1s])' failed: blocks/b0000000325: chunk at byte 2542 does not match its index",
+    "seed 4: the engine failed: blocks/b0000000034: chunk at byte 257 does not match its index",
+    "seed 5: queue_depth{host=\"c\"}  start=-67191705 end=-67131705 step=1000 lookback=300000: {'__name__': 'queue_depth', 'host': 'c', 'zone': 'eu-2'} at t=-67141705: engine says 5.0, reference says 1000.0"
+  ],
+  "queries": 29061,
+  "queries_with_results": 18143,
+  "points_compared": 930798,
+  "queries_by_kind": {
+    "avg by": 1869,
+    "avg_over_time": 1329,
+    "count by": 1820,
+    "count_over_time": 1287,
+    "increase": 1349,
+    "last_over_time": 1277,
+    "max by": 1771,
+    "max_over_time": 1341,
+    "min by": 1838,
+    "min_over_time": 1235,
+    "quantile_over_time": 1334,
+    "rate": 1288,
+    "raw samples": 2914,
+    "selector": 5339,
+    "sum by": 1778,
+    "sum_over_time": 1292
+  },
+  "samples_written": 586680,
+  "series": 1264,
+  "blocks_at_query_time": 891,
+  "reopens": 206,
+  "seconds": 22.39
+}

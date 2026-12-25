@@ -1,0 +1,33 @@
+{
+  "bug": "dod-boundary",
+  "seeds": 2000,
+  "first_seed": 0,
+  "seeds_with_violations": 159,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: database failed after a power cut: blocks/b0000000024: chunk at byte 454 does not match its index",
+    "seed 40: acknowledged sample lost: {'__name__': 'mem', 'host': 'h1', 'zone': 'b'} at t=-1001",
+    "seed 41: database failed after a power cut: blocks/b0000000030: chunk at byte 1243 does not match its index",
+    "seed 47: acknowledged sample lost: {'__name__': 'cpu', 'host': 'h0', 'zone': 'b'} at t=7124",
+    "seed 64: database failed after a power cut: blocks/b0000000008: chunk at byte 1086 does not match its index"
+  ],
+  "power_cuts": 6909,
+  "power_cuts_by_phase": {
+    "append": 1103,
+    "checkpoint": 1105,
+    "compact": 1069,
+    "flush": 1879,
+    "idle": 29,
+    "recover": 1704,
+    "retention": 20
+  },
+  "acknowledged_batches": 195127,
+  "acknowledged_samples": 2295218,
+  "recovery_checks": 18241,
+  "samples_compared": 7460988,
+  "torn_log_tails_repaired": 584,
+  "blocks_written": 79311,
+  "compactions": 30381,
+  "blocks_deleted_by_retention": 4617,
+  "seconds": 18.5
+}

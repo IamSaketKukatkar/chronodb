@@ -1,0 +1,11 @@
+{
+  "bug": "none",
+  "seeds": 5000,
+  "chunks": 2961176,
+  "samples": 22709224,
+  "bytes": 145817618,
+  "failures": [],
+  "failed": false,
+  "seeds_with_failures": 0,
+  "seconds": 150.82
+}

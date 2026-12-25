@@ -1,0 +1,39 @@
+{
+  "bug": "xor-window",
+  "seeds": 200,
+  "seeds_with_mismatches": 199,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: temperature{host!=\"c\",zone!~\"eu-.*\"}  start=-82098145 end=-79331801 step=300000 lookback=300000: {'__name__': 'temperature', 'host': 'web-1', 'zone': 'us-1'} at t=-82095765: engine says 12.795752999999998, reference says 12.795753",
+    "seed 1: increase(requests_total[15m])  start=3534970 end=3534970 step=1 lookback=300000: {'host': 'a'} at t=3534970: engine says 1437.25, reference says 615.5",
+    "seed 2: quantile_over_time(0.99, temperature{zone=~\".*\"}[1s])  start=793190 end=17666336 step=496269 lookback=60000: {'host': 'zürich', 'zone': 'eu-2'} at t=15681260: engine says 10.6, reference says 10.55",
+    "seed 3: rate(requests_total{zone=~\".*\"}[5m])  start=-85213564 end=-85167348 step=5777 lookback=300000: {'host': 'c', 'zone': 'eu-2'} at t=-85213564: engine says 0.6469731046953512, reference says 0.6479935670055962",
+    "seed 4: temperature{host=\"web-1\"}  start=1700001967093 end=1700002267093 step=5000 lookback=300000: {'__name__': 'temperature', 'host': 'web-1', 'zone': 'eu-1'} at t=1700001972093: engine says 0.0036140000000000005, reference says 0.003614"
+  ],
+  "queries": 775,
+  "queries_with_results": 481,
+  "points_compared": 20968,
+  "queries_by_kind": {
+    "avg by": 44,
+    "avg_over_time": 45,
+    "count by": 45,
+    "count_over_time": 32,
+    "increase": 27,
+    "last_over_time": 32,
+    "max by": 54,
+    "max_over_time": 29,
+    "min by": 48,
+    "min_over_time": 34,
+    "quantile_over_time": 40,
+    "rate": 36,
+    "raw samples": 77,
+    "selector": 152,
+    "sum by": 47,
+    "sum_over_time": 33
+  },
+  "samples_written": 586680,
+  "series": 1264,
+  "blocks_at_query_time": 1097,
+  "reopens": 234,
+  "seconds": 3.03
+}

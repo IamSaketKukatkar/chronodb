@@ -1,0 +1,7 @@
+321,157 samples in 47 series, chunks of up to 120, timestamps in s
+1,171,227 bytes = 3.647 bytes per sample (4.4x smaller than 16 raw bytes)
+  per sample: timestamps 1.55 bits, values 26.39 bits, chunk headers 1.21 bits
+  timestamps: 96.76% 1 bit (on schedule), 0.16% 9 bits, 0.17% 12 bits, 2.45% 16 bits, 0.46% 36 bits
+  values:     15.49% 1 bit (unchanged), 78.68% '10' same window, 5.83% '11' new window
+  average size of a changed value: 31.2 bits in the same window, 32.6 bits with a new window
+  every chunk decoded back to the exact input bits

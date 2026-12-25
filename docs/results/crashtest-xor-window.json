@@ -1,0 +1,32 @@
+{
+  "bug": "xor-window",
+  "seeds": 2000,
+  "first_seed": 0,
+  "seeds_with_violations": 2000,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: wrong value: {'__name__': 'cpu', 'host': 'h3', 'zone': 'b'} at t=-3330 holds bits 0x4041c3d70a3d70a5, was written as 0x4041c3d70a3d70a4",
+    "seed 1: wrong value: {'__name__': 'mem', 'host': 'h3', 'zone': 'a'} at t=5046 holds bits 0x4083800000000000, was written as 0x4083a80000000000",
+    "seed 2: wrong value: {'__name__': 'mem', 'host': 'h1', 'zone': 'a'} at t=3985 holds bits 0x4003300000000000, was written as 0x4003333333333333",
+    "seed 3: wrong value: {'__name__': 'cpu', 'host': 'h1', 'zone': 'b'} at t=-2463 holds bits 0x4043380000000000, was written as 0x40433eb851eb851f",
+    "seed 4: half-applied batch: 6 of 7 samples of an unacknowledged write survived the power cut"
+  ],
+  "power_cuts": 1897,
+  "power_cuts_by_phase": {
+    "append": 215,
+    "checkpoint": 350,
+    "compact": 238,
+    "flush": 486,
+    "idle": 7,
+    "recover": 601
+  },
+  "acknowledged_batches": 22521,
+  "acknowledged_samples": 261485,
+  "recovery_checks": 4370,
+  "samples_compared": 280521,
+  "torn_log_tails_repaired": 130,
+  "blocks_written": 7351,
+  "compactions": 1226,
+  "blocks_deleted_by_retention": 38,
+  "seconds": 1.49
+}

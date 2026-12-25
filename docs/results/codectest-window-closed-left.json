@@ -1,0 +1,11 @@
+{
+  "bug": "window-closed-left",
+  "seeds": 1000,
+  "chunks": 601627,
+  "samples": 4573280,
+  "bytes": 29375847,
+  "failures": [],
+  "failed": false,
+  "seeds_with_failures": 0,
+  "seconds": 18.42
+}

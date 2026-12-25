@@ -1,0 +1,4 @@
+nab_taxi   ms  26,264 bytes = 2.545 bytes per sample (6.3x smaller than 16 raw bytes)
+nab_aws    ms  379,470 bytes = 5.604 bytes per sample (2.9x smaller than 16 raw bytes)
+nab_real   ms  1,194,154 bytes = 3.718 bytes per sample (4.3x smaller than 16 raw bytes)
+noaa_lga   ms  401,888 bytes = 7.823 bytes per sample (2.0x smaller than 16 raw bytes)

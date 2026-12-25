@@ -1,0 +1,33 @@
+{
+  "bug": "skip-wal-fsync",
+  "seeds": 2000,
+  "first_seed": 0,
+  "seeds_with_violations": 850,
+  "first_failing_seed": 3,
+  "examples": [
+    "seed 3: acknowledged sample lost: {'__name__': 'cpu', 'host': 'h1', 'zone': 'b'} at t=-1850",
+    "seed 6: acknowledged sample lost: {'__name__': 'mem', 'host': 'h0', 'zone': 'a'} at t=10066",
+    "seed 7: acknowledged sample lost: {'__name__': 'cpu', 'host': 'h0', 'zone': 'ü'} at t=2767",
+    "seed 8: acknowledged sample lost: {'__name__': 'cpu', 'host': 'h0', 'zone': 'a'} at t=3603",
+    "seed 14: acknowledged sample lost: {'__name__': 'mem', 'host': 'h1', 'zone': 'a'} at t=792"
+  ],
+  "power_cuts": 5714,
+  "power_cuts_by_phase": {
+    "append": 522,
+    "checkpoint": 1039,
+    "compact": 919,
+    "flush": 1699,
+    "idle": 32,
+    "recover": 1494,
+    "retention": 9
+  },
+  "acknowledged_batches": 135234,
+  "acknowledged_samples": 1636572,
+  "recovery_checks": 13723,
+  "samples_compared": 5112223,
+  "torn_log_tails_repaired": 810,
+  "blocks_written": 54326,
+  "compactions": 20211,
+  "blocks_deleted_by_retention": 3005,
+  "seconds": 13.66
+}

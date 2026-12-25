@@ -1,0 +1,28 @@
+--- nab_real
+321,157 lines: 321,157 samples written in 10.22 s (31,415 samples/s)
+wrote 1 blocks (36 before, 33 now, 0 merges)
+database        DATA/db-nab_real
+series          47
+samples         321,157
+time range      2011-07-01T00:00:01Z to 2015-09-17T17:10:00Z
+settings        block range 1d, up to 120 samples per chunk
+in memory       0 samples in 0 series
+log             57 bytes in 2 segments
+blocks          33 holding 321,157 samples
+on disk         1,320,639 bytes = 4.112 bytes per sample (chunks + index + metadata; raw is 16)
+  ... 33 more blocks (use --blocks N or --json)
+checked 33 blocks (2,737 chunks, 321,157 samples) and 2 log segments (1 records): no damage found
+--- noaa_lga
+13,252 lines: 51,371 samples written in 2.16 s (23,740 samples/s)
+wrote 1 blocks (18 before, 17 now, 0 merges)
+database        DATA/db-noaa_lga
+series          4
+samples         51,371
+time range      2023-01-01T00:15:00Z to 2023-12-31T23:51:00Z
+settings        block range 1d, up to 120 samples per chunk
+in memory       0 samples in 0 series
+log             57 bytes in 2 segments
+blocks          17 holding 51,371 samples
+on disk         430,044 bytes = 8.371 bytes per sample (chunks + index + metadata; raw is 16)
+  ... 17 more blocks (use --blocks N or --json)
+checked 17 blocks (464 chunks, 51,371 samples) and 2 log segments (1 records): no damage found

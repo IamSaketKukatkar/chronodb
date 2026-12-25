@@ -1,0 +1,183 @@
+{
+  "file": "uci_power.lp",
+  "lines": 2049280,
+  "megabytes": 261.4,
+  "machine_before": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.16",
+    "cpus": 10,
+    "load_average_1_5_15_min": [
+      6.82,
+      17.88,
+      27.25
+    ]
+  },
+  "settings": {
+    "batch_lines": 5000,
+    "fsync_per_batch": true
+  },
+  "parse_only": {
+    "samples": 14344960,
+    "seconds": 15.42,
+    "cpu_seconds": 15.398,
+    "samples_per_sec": 930309,
+    "lines_per_sec": 132901,
+    "megabytes_per_sec": 16.95
+  },
+  "ingest": {
+    "samples_accepted": 14344960,
+    "samples_refused": 0,
+    "batches": 410,
+    "seconds": 107.233,
+    "cpu_seconds": 106.882,
+    "samples_per_sec": 133774,
+    "samples_per_cpu_sec": 134213,
+    "lines_per_sec": 19111,
+    "megabytes_per_sec": 2.44
+  },
+  "storage": {
+    "series": 7,
+    "blocks": 58,
+    "samples_in_blocks": 14336119,
+    "samples_in_head": 8841,
+    "block_bytes": 51568406,
+    "block_bytes_per_sample": 3.5970966758855725,
+    "wal_bytes_now": 177251,
+    "wal_bytes_written": 286906493,
+    "compactions": 689
+  },
+  "reopen": {
+    "seconds": 0.166,
+    "cpu_seconds": 0.166,
+    "samples_replayed_from_log": 8841
+  },
+  "queries": [
+    {
+      "what": "raw scan, one series, whole time range",
+      "query": "power_active_kw{site=\"sceaux\"}",
+      "series": "power_active_kw{site=\"sceaux\"}",
+      "cold": {
+        "seconds": 1.3631,
+        "cpu_seconds": 1.3581,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1503371,
+        "chunks_touched": 17083,
+        "chunks_decoded": 17083,
+        "points_returned": 2049280
+      },
+      "warm": {
+        "seconds": 1.3743,
+        "cpu_seconds": 1.3738,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1491116,
+        "chunks_touched": 17083,
+        "chunks_decoded": 17083,
+        "points_returned": 2049280
+      }
+    },
+    {
+      "what": "avg_over_time, one series, 1w windows",
+      "query": "avg_over_time(power_active_kw{site=\"sceaux\"}[1w])",
+      "series": "power_active_kw{site=\"sceaux\"}",
+      "cold": {
+        "seconds": 1.3258,
+        "cpu_seconds": 1.3253,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1545711,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 206
+      },
+      "warm": {
+        "seconds": 1.2915,
+        "cpu_seconds": 1.291,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1586768,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 206
+      }
+    },
+    {
+      "what": "quantile_over_time(0.99), one series, 1w windows",
+      "query": "quantile_over_time(0.99, power_active_kw{site=\"sceaux\"}[1w])",
+      "series": "power_active_kw{site=\"sceaux\"}",
+      "cold": {
+        "seconds": 1.6434,
+        "cpu_seconds": 1.6411,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1246962,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 206
+      },
+      "warm": {
+        "seconds": 1.6081,
+        "cpu_seconds": 1.6073,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1274351,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 206
+      }
+    },
+    {
+      "what": "rate, one series, 1w windows",
+      "query": "rate(power_active_kw{site=\"sceaux\"}[1w])",
+      "series": "power_active_kw{site=\"sceaux\"}",
+      "cold": {
+        "seconds": 1.5359,
+        "cpu_seconds": 1.5351,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1334259,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 205
+      },
+      "warm": {
+        "seconds": 1.495,
+        "cpu_seconds": 1.4942,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1370795,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 205
+      }
+    },
+    {
+      "what": "max by () of max_over_time, every series of the metric, 1w windows",
+      "query": "max(max_over_time(power_active_kw[1w]))",
+      "series": "power_active_kw{site=\"sceaux\"}",
+      "cold": {
+        "seconds": 1.4395,
+        "cpu_seconds": 1.4386,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1423651,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 206
+      },
+      "warm": {
+        "seconds": 1.4169,
+        "cpu_seconds": 1.4153,
+        "samples_scanned": 2049280,
+        "samples_per_sec": 1446289,
+        "chunks_touched": 17010,
+        "chunks_decoded": 17010,
+        "points_returned": 206
+      }
+    }
+  ],
+  "machine_after": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.16",
+    "cpus": 10,
+    "load_average_1_5_15_min": [
+      5.96,
+      13.13,
+      23.74
+    ]
+  }
+}

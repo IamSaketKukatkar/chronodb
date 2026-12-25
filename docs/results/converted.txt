@@ -1,0 +1,5 @@
+nab_aws.lp           67,718 lines     5,973,593 bytes
+nab_real.lp         321,157 lines    25,689,940 bytes
+nab_taxi.lp          10,320 lines       348,316 bytes
+noaa_lga.lp          13,252 lines     1,191,417 bytes
+uci_power.lp      2,049,280 lines   261,399,501 bytes

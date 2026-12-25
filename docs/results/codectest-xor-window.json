@@ -1,0 +1,17 @@
+{
+  "bug": "xor-window",
+  "seeds": 1000,
+  "chunks": 40213,
+  "samples": 306345,
+  "bytes": 1900851,
+  "failures": [
+    "seed 0: a value came out with different bits",
+    "seed 1: a value came out with different bits",
+    "seed 2: a value came out with different bits",
+    "seed 3: a value came out with different bits",
+    "seed 4: a value came out with different bits"
+  ],
+  "failed": true,
+  "seeds_with_failures": 1000,
+  "seconds": 1.31
+}

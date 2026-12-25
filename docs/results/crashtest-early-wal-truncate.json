@@ -1,0 +1,32 @@
+{
+  "bug": "early-wal-truncate",
+  "seeds": 2000,
+  "first_seed": 0,
+  "seeds_with_violations": 1156,
+  "first_failing_seed": 1,
+  "examples": [
+    "seed 1: acknowledged sample lost: {'__name__': 'mem', 'host': 'h0', 'zone': 'ü'} at t=5350",
+    "seed 2: acknowledged sample lost: {'__name__': 'mem', 'host': 'h1', 'zone': 'a'} at t=3963",
+    "seed 3: acknowledged sample lost: {'__name__': 'cpu', 'host': 'h1', 'zone': 'b'} at t=-2344",
+    "seed 4: acknowledged sample lost: {'__name__': 'mem', 'host': 'h2', 'zone': 'b'} at t=-2096",
+    "seed 5: acknowledged sample lost: {'__name__': 'mem', 'host': 'h1', 'zone': 'b'} at t=13071"
+  ],
+  "power_cuts": 5079,
+  "power_cuts_by_phase": {
+    "append": 691,
+    "checkpoint": 2544,
+    "compact": 547,
+    "idle": 13,
+    "recover": 1277,
+    "retention": 7
+  },
+  "acknowledged_batches": 102851,
+  "acknowledged_samples": 1204932,
+  "recovery_checks": 11417,
+  "samples_compared": 3525131,
+  "torn_log_tails_repaired": 399,
+  "blocks_written": 39574,
+  "compactions": 14359,
+  "blocks_deleted_by_retention": 2016,
+  "seconds": 10.19
+}

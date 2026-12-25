@@ -1,0 +1,17 @@
+{
+  "bug": "dod-boundary",
+  "seeds": 1000,
+  "chunks": 37289,
+  "samples": 291032,
+  "bytes": 1865491,
+  "failures": [
+    "seed 0: timestamp 20 of 120 came out different",
+    "seed 1: timestamp 87 of 500 came out different",
+    "seed 2: timestamp 18 of 60 came out different",
+    "seed 3: timestamp 21 of 120 came out different",
+    "seed 4: timestamp 2 of 60 came out different"
+  ],
+  "failed": true,
+  "seeds_with_failures": 1000,
+  "seconds": 1.19
+}

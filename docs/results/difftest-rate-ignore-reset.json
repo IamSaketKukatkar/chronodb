@@ -1,0 +1,39 @@
+{
+  "bug": "rate-ignore-reset",
+  "seeds": 200,
+  "seeds_with_mismatches": 200,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: max by (nope, zone) (max (rate(queue_depth{host!=\"b\"}[1m])))  start=-83603382 end=-83230315 step=53295 lookback=1000: {} at t=-83603382: engine says 16.633610560176002, reference says 133335555693.12822",
+    "seed 1: increase(requests_total[15m])  start=3534970 end=3534970 step=1 lookback=300000: {'host': 'a'} at t=3534970: engine says 52.0, reference says 615.5",
+    "seed 2: rate(temperature[5m])  start=10520994 end=12942002 step=67250 lookback=60000: {'host': 'a', 'zone': 'eu-1'} at t=10520994: engine says 0.02704926281219079, reference says 0.16577448228433486",
+    "seed 3: rate(requests_total{zone=~\".*\"}[5m])  start=-85213564 end=-85167348 step=5777 lookback=300000: {'host': '東京', 'zone': 'eu-2'} at t=-85213564: engine says -3.443267864361292, reference says 0.020836719300219617",
+    "seed 4: increase(requests_total[15m])  start=1700001278165 end=1700001312500 step=60000 lookback=300000: {'host': 'c'} at t=1700001278165: engine says 6.0, reference says 685.5"
+  ],
+  "queries": 3898,
+  "queries_with_results": 2298,
+  "points_compared": 137079,
+  "queries_by_kind": {
+    "avg by": 237,
+    "avg_over_time": 209,
+    "count by": 228,
+    "count_over_time": 186,
+    "increase": 164,
+    "last_over_time": 186,
+    "max by": 236,
+    "max_over_time": 183,
+    "min by": 240,
+    "min_over_time": 195,
+    "quantile_over_time": 189,
+    "rate": 170,
+    "raw samples": 368,
+    "selector": 693,
+    "sum by": 239,
+    "sum_over_time": 175
+  },
+  "samples_written": 586680,
+  "series": 1264,
+  "blocks_at_query_time": 1097,
+  "reopens": 234,
+  "seconds": 5.55
+}

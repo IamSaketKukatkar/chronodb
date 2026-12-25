@@ -1,0 +1,33 @@
+{
+  "bug": "compact-drop-last",
+  "seeds": 2000,
+  "first_seed": 0,
+  "seeds_with_violations": 2000,
+  "first_failing_seed": 0,
+  "examples": [
+    "seed 0: acknowledged sample lost: {'__name__': 'cpu', 'host': 'h3', 'zone': 'b'} at t=-3011",
+    "seed 1: acknowledged sample lost: {'__name__': 'mem', 'host': 'h0', 'zone': 'ü'} at t=5099",
+    "seed 2: acknowledged sample lost: {'__name__': 'mem', 'host': 'h1', 'zone': 'a'} at t=3664",
+    "seed 3: acknowledged sample lost: {'__name__': 'cpu', 'host': 'h1', 'zone': 'b'} at t=-2412",
+    "seed 4: acknowledged sample lost: {'__name__': 'mem', 'host': 'h2', 'zone': 'b'} at t=-2102"
+  ],
+  "power_cuts": 3461,
+  "power_cuts_by_phase": {
+    "append": 467,
+    "checkpoint": 583,
+    "compact": 479,
+    "flush": 906,
+    "idle": 15,
+    "recover": 1004,
+    "retention": 7
+  },
+  "acknowledged_batches": 40035,
+  "acknowledged_samples": 475966,
+  "recovery_checks": 6445,
+  "samples_compared": 724652,
+  "torn_log_tails_repaired": 260,
+  "blocks_written": 14433,
+  "compactions": 3713,
+  "blocks_deleted_by_retention": 226,
+  "seconds": 3.14
+}

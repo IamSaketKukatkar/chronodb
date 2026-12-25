@@ -1,0 +1,27 @@
+{
+  "bug": "none",
+  "seeds": 20000,
+  "first_seed": 0,
+  "seeds_with_violations": 0,
+  "first_failing_seed": null,
+  "examples": [],
+  "power_cuts": 70248,
+  "power_cuts_by_phase": {
+    "append": 11634,
+    "checkpoint": 11063,
+    "compact": 11093,
+    "flush": 19264,
+    "idle": 251,
+    "recover": 16717,
+    "retention": 226
+  },
+  "acknowledged_batches": 2016139,
+  "acknowledged_samples": 23996477,
+  "recovery_checks": 188379,
+  "samples_compared": 81143358,
+  "torn_log_tails_repaired": 5911,
+  "blocks_written": 816172,
+  "compactions": 315027,
+  "blocks_deleted_by_retention": 45846,
+  "seconds": 280.05
+}
