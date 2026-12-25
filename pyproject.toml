@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronodb"
+version = "0.1.0"
+description = "A time-series database from scratch: Gorilla compression, write-ahead log, immutable blocks with a label index, compaction, and a small PromQL-style query engine, verified by crash and differential test harnesses."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Saket Kukatkar" }]
+keywords = ["time-series", "database", "gorilla", "compression", "tsdb", "write-ahead-log", "promql", "crash-recovery"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Database :: Database Engines/Servers",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "pip-audit>=2.7", "bandit>=1.7"]
+
+[project.scripts]
+chronodb = "chronodb.cli:main"
+
+[tool.setuptools]
+packages = ["chronodb"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+# S603: the tests start this project's own interpreter with a fixed argv.
+# S310: the tests call the project's own HTTP server on 127.0.0.1.
+# E501: test tables of literal inputs read better on one line.
+"tests/*" = ["S101", "S311", "S603", "S310", "E501"]
+# Seeded pseudo-random numbers drive the simulated disk and the test
+# harnesses. Nothing here is security sensitive.
+"chronodb/fs.py" = ["S311"]
+"chronodb/crashtest.py" = ["S311"]
+"chronodb/difftest.py" = ["S311"]
+"chronodb/codectest.py" = ["S311"]
+"scripts/*" = ["S311", "S310"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
